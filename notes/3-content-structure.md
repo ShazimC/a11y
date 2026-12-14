@@ -68,7 +68,7 @@ Do:
 </footer>
 ```
 
-Why? - Semantic landmark HTMl elements and ARIA are used where appropriate to identify the purpose of the element as well as the structure of the content that the user can follow more easily.
+Why? - Semantic landmark HTML elements and ARIA are used where appropriate to identify the purpose of the element as well as the structure of the content that the user can follow more easily.
 
 ## Headings
 
@@ -270,7 +270,7 @@ Layout tables must be hidden from AT users with the ARIA presentation role or ar
 </table>
 ```
 
-Ideally, if the information doesn't need to get presented in a table format, we should use landmarks and semantic HTMl instead.
+Ideally, if the information doesn't need to get presented in a table format, we should use landmarks and semantic HTML instead.
 
 ### Data
 

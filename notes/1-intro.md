@@ -7,6 +7,7 @@
 - Hearing
 - Cognitive
 - Seizure and vestibular disorders
+  - Vestibular system = inner ear systems
 - Speech
 
 ## Other aspects to consider

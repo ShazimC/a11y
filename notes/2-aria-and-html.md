@@ -9,13 +9,13 @@
 
 ### 3 main features of ARIA
 
-- Roles - what an element's role is or what it does on the page/app.
+- **Roles** - what an element's role is or what it does on the page/app.
 
 ```html
 <div role="button">Self-destruct</div>
 ```
 
-- Properties - express characteristics or relationships to objects.
+- **Properties** - express characteristics or relationships.
 
 ```html
 <div role="button" aria-describedby="more-info">Self-destruct</div>
@@ -23,9 +23,9 @@
 <div id="more-info">This page will self destruct in 10 seconds.</div>
 ```
 
-Div message with the id more-info describes the purpose/role/ensuing action of the Self-destruct button. So the aria-describedby property expresses this relationship as "This button is described by the element with the id of "more-info".
+Div message with the id more-info describes the purpose/role/ensuing action of the self-destruct button. So the aria-describedby property expresses this relationship as "This button is described by the element with the id of "more-info".
 
-- States/Values - define the current conditions or data values associated with the element.
+- **States/Values** - define the current conditions or data values associated with the element.
 
 ```html
 <div role="button" aria-describedby="more-info" aria-pressed="false">Self-destruct</div>
@@ -65,7 +65,7 @@ Simply adding ARIA attributes to HTML is not always sufficient, in many cases yo
 </div>
 ```
 
-Do less work and have better performing code when you use HTML elements as intended. Each element was created for a purpose. When it's used for that purpose, most of the time that leads to more accessibility.
+Do less work and have better performing code when you use HTML elements as intended. Each element was created for a purpose. When it's used for that purpose, most of the time that leads to more accessibility with less work.
 
 ### Rule #3 - Always support keyboard navigation.
 
@@ -88,7 +88,7 @@ Do less work and have better performing code when you use HTML elements as inten
 
 ### Rule #4 - Don't hide focusable elements
 
-Adding `role="presentation"` or `aria-hidden="true"` to elements that need to have focus will send a message to AT that these elements are are hidden or for presentation only. AT will then skip these elements, leading to confusion or disruption for users attempting to interact with them.
+Adding `role="presentation"` or `aria-hidden="true"` to elements that need to have focus will send a message to AT that these elements are hidden or for presentation only. AT will then skip these elements, leading to confusion or disruption for users attempting to interact with them.
 
 ```html
 <div aria-hidden="true">
@@ -101,7 +101,7 @@ Adding `role="presentation"` or `aria-hidden="true"` to elements that need to ha
 
 The purpose of an interactive element needs to be conveyed to a user before they can understand how best to interact with it.
 
-Accessible names can be the content surrounded by an element such as:
+Accessible names can be the content of, or surrounded by, an element and expressed in forms such as:
 
 - alternate text
 - form field labels
@@ -129,7 +129,7 @@ Using semantic HTML on its own is a best practice. However, in certain situation
 
 ```html
 <a role="heading">Read more</a>
-<!-- This role doesn't make sense here. -->
+<!-- This role doesn't make sense here. It's not a heading. -->
 <a aria-label="Read more about some awesome article title">Read more</a>
 <!-- Better -->
 
