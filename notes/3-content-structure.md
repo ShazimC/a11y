@@ -107,7 +107,7 @@ Tip - Decoupling CSS styles from headings is helpful. It allows flexibility in a
 </main>
 ```
 
-For exmaple, in a landing page, h1s may need to get styled uniquely (Cursive, extremely large, animated maybe) to adhere to a more marketable design. Whereas in an app dashboard, you'll need the h1s to be styled in a more generic/less attention grabby way (Sans font, smaller size, not animated).
+For example, in a landing page, h1s may need to get styled uniquely (Cursive, extremely large, animated maybe) to adhere to a more marketable design. Whereas in an app dashboard, you'll need the h1s to be styled in a more generic/less attention grabby way (Sans font, smaller size, not animated).
 
 Don't:
 
@@ -276,7 +276,7 @@ Ideally, if the information doesn't need to get presented in a table format, we 
 
 Data tables are tables made with table semantic HTML used primarily to present tabular data.
 
-Unline layout tables, these tables and their elements **must** be exposed to AT users.
+Unlike layout tables, these tables and their elements **must** be exposed to AT users.
 
 Most tables can suffice with semantic th, tr, and td element usage but more complex ones may require rowgroup, colgroup, caption, and scope to convey meaning and relationships.
 

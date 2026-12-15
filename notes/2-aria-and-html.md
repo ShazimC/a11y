@@ -101,7 +101,7 @@ Adding `role="presentation"` or `aria-hidden="true"` to elements that need to ha
 
 The purpose of an interactive element needs to be conveyed to a user before they can understand how best to interact with it.
 
-Accessible names can be the content of, or surrounded by, an element and expressed in forms such as:
+Accessible names can be based on the content of, or surrounded by, an element and expressed in forms such as:
 
 - alternate text
 - form field labels
