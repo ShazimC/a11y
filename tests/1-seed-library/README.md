@@ -21,9 +21,9 @@ These came from visitors. Each describes a symptom, and some have more than one 
 - [ ] Let users jump to the main content.
 - [ ] Let users jump to the menu.
 - [x] Fix the page's heading list.
-- [ ] Fix the Tab order of the Reserve buttons.
-- [ ] Make the Reserve buttons work with the keyboard.
-- [ ] Make each Reserve button say which seed it's for.
+- [x] Fix the Tab order of the Reserve buttons.
+- [x] Make the Reserve buttons work with the keyboard.
+- [x] Make each Reserve button say which seed it's for.
 - [ ] Announce whether a reservation worked.
 - [ ] Make the reservation limit known to screen reader users.
 - [ ] Give the unhelpful link a useful name.
