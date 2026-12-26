@@ -137,9 +137,11 @@ Using semantic HTML on its own is a best practice. However, in certain situation
   <summary role="button">more information</summary>
 </details>
 <!-- 
- Side effect of this is that role="button" overrides the details and summary elements' built-in semantics. 
- A screen reader will announce summary as a plain button which is totally wrong in this case. It's not interactable as a button it's meant to be read.
- Details semantic html also exposes expand/collapse state which is dropped if the content is a "button".
+ Side effect of this is that role="button" overrides the summary element's built-in semantics. 
+
+ By default, a summary element's announced as a "button, expanded/collapsed". The role would override
+ that to just be a plain button which would not be the correct message. This would prevent screen
+ readers from knowing that the summary can be opened and closed upon interaction.
 -->
 
 <details>

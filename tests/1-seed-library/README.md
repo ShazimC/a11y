@@ -28,7 +28,7 @@ These came from visitors. Each describes a symptom, and some have more than one 
 - [x] Make the reservation limit known to screen reader users.
 - [x] Give the unhelpful donate link a useful name.
 - [x] Make the notice findable by screen reader users.
-- [ ] Give every link and control a name that voice users can see and say.
+- [x] Give every link and control a name that voice users can see and say.
 - [x] Structure the borrowing instructions so they aren't one run of paragraphs.
 - [x] Make the two questions below the instructions announce the same way.
 - [x] Stop the featured seeds being announced as a table.

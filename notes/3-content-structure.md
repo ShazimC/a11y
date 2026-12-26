@@ -245,7 +245,8 @@ Generally used for organizing data or page layout in a tabular format. Tables ha
 
 Layout tables are tables made with table semantic HTML `<table>`, `<caption>`, `<th>`, `<tr>` etc used primarily to organize the page content itself rather than present tabular data. Today, you'll find this less as we've moved towards using a mix of divs and landmarks for this use but in some cases like emails, newsletters, ads they still get used sometimes.
 
-Layout tables must be hidden from AT users with the ARIA presentation role or aria-hidden state:
+Layout tables are organizational only, so their table semantics should be hidden with `role=presentation`:
+(Don't use aria-hidden, that would hide the content as well)
 
 ```html
 <!-- Dont -->
@@ -270,7 +271,7 @@ Layout tables must be hidden from AT users with the ARIA presentation role or ar
 </table>
 ```
 
-Ideally, if the information doesn't need to get presented in a table format, we should use landmarks and semantic HTML instead.
+Ideally, if the information doesn't need to get presented in a table format, we should use landmarks, semantic HTML, flexbox, or grid instead.
 
 ### Data
 
