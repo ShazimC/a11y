@@ -76,16 +76,16 @@ details {
 
 .featured {
   width: 100%;
-  table-layout: fixed;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
 }
-.featured caption {
-  display: none;
-}
-.featured th,
-.featured td {
-  padding: 1rem;
-  font-weight: 400;
-  text-align: center;
+.featured li {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
 }
 
 .search {

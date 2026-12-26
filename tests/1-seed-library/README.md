@@ -18,17 +18,38 @@ These came from visitors. Each describes a symptom, and some have more than one 
 6. **Screen reader user:** "The borrowing instructions read as one long run of paragraphs. One of the two questions below them doesn't sound like the other."
 7. **Screen reader user:** "Featured seeds is announced as a table, but it isn't data. The catalogue is data, but I only hear loose values."
 
+- [ ] Let users jump to the main content.
+- [ ] Let users jump to the menu.
+- [x] Fix the page's heading list.
+- [ ] Fix the Tab order of the Reserve buttons.
+- [ ] Make the Reserve buttons work with the keyboard.
+- [ ] Make each Reserve button say which seed it's for.
+- [ ] Announce whether a reservation worked.
+- [ ] Make the reservation limit known to screen reader users.
+- [ ] Give the unhelpful link a useful name.
+- [ ] Make the notice findable by screen reader users.
+- [ ] Give every link and control a name that voice users can see and say.
+- [ ] Structure the borrowing instructions so they aren't one run of paragraphs.
+- [ ] Make the two questions below the instructions announce the same way.
+- [ ] Stop the featured seeds being announced as a table.
+- [ ] Make the catalogue announce as a data table.
+
 ## Part 2: Rebuild the sowing guide
 
-The sowing guide is a grid of `div`s. Rebuild it so that someone who lands on "4 cm" can find out that it is the **indoor** **depth** for a **climbing bean**.
+The sowing guide is a grid of `div`s.
 
-- Use no ARIA.
-- Keep both header rows.
-- Style it however you like. The `data-table` class is there to reuse.
+- [ ] Rebuild it in semantic HTML, without ARIA.
+- [ ] Keep both header rows.
+- [ ] Make sure someone who lands on "4 cm" can tell it's the **indoor** **depth** for a **climbing bean**.
+- [ ] Style it however you like. The `data-table` class is there to reuse.
+- [ ] Check the page still looks roughly the same.
 
 ## Part 3: Questions
 
-Answer in your own words under each one. Some of these test claims in your notes that need correcting, so check the sources and update your notes where they're wrong.
+Answer in your own words under each one.
+
+- [ ] Check the sources for the claims about your notes in questions 2 and 3.
+- [ ] Correct your notes where they're wrong.
 
 1. Which POUR principle does each report in Part 1 mainly fall under? Pick any three and explain why.
 
@@ -56,8 +77,11 @@ Answer in your own words under each one. Some of these test claims in your notes
 
 ## Check your work
 
-- Unplug your mouse and reserve a sunflower, then undo it.
-- Inspect the accessibility tree in your browser's dev tools. Check the name, role and state of each control.
-- Turn on VoiceOver with Cmd+F5, open the rotor with Ctrl+Option+U, and browse by headings, landmarks and links.
-
-When you're done, ask Copilot to review your changes and answers.
+- [ ] Unplug your mouse and reserve a sunflower.
+- [ ] Undo the reservation, still without the mouse.
+- [ ] In your browser's dev tools, check the name, role and state of each control in the accessibility tree.
+- [ ] Turn on VoiceOver with Cmd+F5.
+- [ ] In the rotor (Ctrl+Option+U), browse by headings.
+- [ ] In the rotor, browse by landmarks.
+- [ ] In the rotor, browse by links.
+- [ ] Ask Copilot to review your changes and answers.
