@@ -30,19 +30,27 @@
         <h2 class="title-l">Featured seeds</h2>
         <ul class="featured">
           <li>
-            <a href="#tomato"><img src="images/tomato.svg" width="96" height="96" /></a>
+            <a href="#tomato"
+              ><img src="images/tomato.svg" alt="Balcony tomato" width="96" height="96"
+            /></a>
             <p>Good for small balconies.</p>
-            <a href="#tomato">Read more</a>
+            <a href="#tomato"
+              >Read more <span class="visually-hidden">about Balcony tomato</span></a
+            >
           </li>
           <li>
-            <a href="#bean"><img src="images/bean.svg" width="96" height="96" /></a>
+            <a href="#bean"
+              ><img src="images/bean.svg" alt="Climbing bean" width="96" height="96"
+            /></a>
             <p>Climbs anything you give it.</p>
-            <a href="#bean">Read more</a>
+            <a href="#bean">Read more <span class="visually-hidden">about Climbing bean</span></a>
           </li>
           <li>
-            <a href="#sunflower"><img src="images/sunflower.svg" width="96" height="96" /></a>
+            <a href="#sunflower"
+              ><img src="images/sunflower.svg" alt="Sunflower" width="96" height="96"
+            /></a>
             <p>Grows taller than you.</p>
-            <a href="#sunflower">Read more</a>
+            <a href="#sunflower">Read more <span class="visually-hidden">about Sunflower</span></a>
           </li>
         </ul>
       </div>
@@ -84,8 +92,9 @@
       <div class="block" id="catalogue">
         <h2 class="title-l">Catalogue</h2>
         <div class="search">
+          <label for="filter">Filter by name</label>
           <input type="text" id="filter" placeholder="Filter by name" />
-          <button type="button" id="clear">✕</button>
+          <button type="button" id="clear" aria-label="Clear filter">Clear</button>
         </div>
         <p id="limit">Reservations are limited to two packets per visit.</p>
         <table class="data-table">

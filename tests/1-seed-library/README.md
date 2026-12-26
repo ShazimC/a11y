@@ -26,7 +26,7 @@ These came from visitors. Each describes a symptom, and some have more than one 
 - [x] Make each Reserve button say which seed it's for.
 - [x] Announce whether a reservation worked.
 - [x] Make the reservation limit known to screen reader users.
-- [ ] Give the unhelpful link a useful name.
+- [x] Give the unhelpful donate link a useful name.
 - [x] Make the notice findable by screen reader users.
 - [ ] Give every link and control a name that voice users can see and say.
 - [x] Structure the borrowing instructions so they aren't one run of paragraphs.
