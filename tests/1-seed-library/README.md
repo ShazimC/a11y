@@ -25,7 +25,7 @@ These came from visitors. Each describes a symptom, and some have more than one 
 - [x] Make the Reserve buttons work with the keyboard.
 - [x] Make each Reserve button say which seed it's for.
 - [x] Announce whether a reservation worked.
-- [ ] Make the reservation limit known to screen reader users.
+- [x] Make the reservation limit known to screen reader users.
 - [ ] Give the unhelpful link a useful name.
 - [x] Make the notice findable by screen reader users.
 - [ ] Give every link and control a name that voice users can see and say.
