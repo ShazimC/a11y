@@ -8,68 +8,68 @@
     <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="site-header">
+    <header class="site-header">
       <div class="brand">
         <img src="images/leaf.svg" alt="" width="40" height="40" />
         <h1 class="title-xl">Fern Street Seed Library</h1>
       </div>
-      <div class="nav">
+      <nav class="nav">
         <a href="#borrow">How to borrow</a>
         <a href="#catalogue">Catalogue</a>
         <a href="#sowing">Sowing guide</a>
-      </div>
-    </div>
+      </nav>
+    </header>
 
-    <div class="content">
-      <div class="notice">
+    <main class="content">
+      <aside class="notice">
         <p>We are short on bean seeds this season.</p>
         <a href="#donate">Donate seeds</a>
-      </div>
+      </aside>
 
       <div class="block">
         <h2 class="title-l">Featured seeds</h2>
         <ul class="featured">
           <li>
-              <a href="#tomato"><img src="images/tomato.svg" width="96" height="96" /></a>
-              <p>Good for small balconies.</p>
-              <a href="#tomato">Read more</a>
+            <a href="#tomato"><img src="images/tomato.svg" width="96" height="96" /></a>
+            <p>Good for small balconies.</p>
+            <a href="#tomato">Read more</a>
           </li>
           <li>
-              <a href="#bean"><img src="images/bean.svg" width="96" height="96" /></a>
-              <p>Climbs anything you give it.</p>
-              <a href="#bean">Read more</a>
+            <a href="#bean"><img src="images/bean.svg" width="96" height="96" /></a>
+            <p>Climbs anything you give it.</p>
+            <a href="#bean">Read more</a>
           </li>
           <li>
-              <a href="#sunflower"><img src="images/sunflower.svg" width="96" height="96" /></a>
-              <p>Grows taller than you.</p>
-              <a href="#sunflower">Read more</a>
+            <a href="#sunflower"><img src="images/sunflower.svg" width="96" height="96" /></a>
+            <p>Grows taller than you.</p>
+            <a href="#sunflower">Read more</a>
           </li>
         </ul>
       </div>
 
       <div class="block" id="borrow">
         <h2 class="title-l">How to borrow</h2>
-        <div class="steps">
-          <p>1. Reserve a packet from the catalogue.</p>
-          <p>2. Collect it from the front desk within a week.</p>
-          <p>3. Grow it, and let one plant go to seed.</p>
-          <p>4. Return a packet of saved seeds.</p>
-        </div>
+        <ol class="steps">
+          <li>Reserve a packet from the catalogue.</li>
+          <li>Collect it from the front desk within a week.</li>
+          <li>Grow it, and let one plant go to seed.</li>
+          <li>Return a packet of saved seeds.</li>
+        </ol>
 
         <h3 class="title-m">What to bring</h3>
-        <div class="items">
-          <p>• Your library card</p>
-          <p>• A small envelope</p>
-          <p>• A pen for labelling</p>
-        </div>
+        <ul class="items">
+          <li>Your library card</li>
+          <li>A small envelope</li>
+          <li>A pen for labelling</li>
+        </ul>
 
         <h3 class="title-m">Words you will see on packets</h3>
-        <div class="terms">
-          <p><b>Heirloom</b></p>
-          <p>A variety passed down through generations of growers.</p>
-          <p><b>Hardy</b></p>
-          <p>Able to survive frost outdoors.</p>
-        </div>
+        <dl class="terms">
+          <dt>Heirloom</dt>
+          <dd>A variety passed down through generations of growers.</dd>
+          <dt>Hardy</dt>
+          <dd>Able to survive frost outdoors.</dd>
+        </dl>
 
         <details>
           <summary>What if my plants die?</summary>
@@ -89,7 +89,9 @@
         </div>
         <p id="limit">Reservations are limited to two packets per visit.</p>
         <table class="data-table">
-          <caption>Seed catalogue</caption>
+          <caption class="title-m">
+            Seed catalogue
+          </caption>
           <tr>
             <th class="cell-head">Seed</th>
             <th class="cell-head">Harvested</th>
@@ -97,72 +99,107 @@
             <th class="cell-head">Reservation</th>
           </tr>
           <tr id="tomato" data-seed="Balcony tomato">
-            <td>Balcony tomato</td>
+            <th scope="row" id="tomato-name">Balcony tomato</th>
             <td>2025</td>
             <td>14</td>
             <td>
-              <button class="reserve" htmlFor="tomato">Reserve</button>
+              <button
+                id="tomato-reserve"
+                class="reserve"
+                aria-pressed="false"
+                aria-labelledby="tomato-reserve tomato-name"
+              >
+                Reserve
+              </button>
             </td>
           </tr>
           <tr id="bean" data-seed="Climbing bean">
-            <td>Climbing bean</td>
+            <th scope="row" id="bean-name">Climbing bean</th>
             <td>2024</td>
             <td>2</td>
             <td>
-              <button class="reserve" htmlFor="bean">Reserve</button>
+              <button
+                id="bean-reserve"
+                class="reserve"
+                aria-pressed="false"
+                aria-labelledby="bean-reserve bean-name"
+              >
+                Reserve
+              </button>
             </td>
           </tr>
           <tr id="sunflower" data-seed="Giant sunflower">
-            <td>Giant sunflower</td>
+            <th scope="row" id="sunflower-name">Giant sunflower</th>
             <td>2025</td>
             <td>9</td>
             <td>
-              <button class="reserve" htmlFor="sunflower">Reserve</button>
+              <button
+                id="sunflower-reserve"
+                class="reserve"
+                aria-pressed="false"
+                aria-labelledby="sunflower-reserve sunflower-name"
+              >
+                Reserve
+              </button>
             </td>
           </tr>
         </table>
       </div>
 
-      <div class="block" id="sowing">
-        <h2 class="title-l">Sowing guide</h2>
-        <div class="sowing-grid">
-          <div class="cell-head"></div>
-          <div class="cell-head span-2">Indoors</div>
-          <div class="cell-head span-2">Outdoors</div>
+	  <h2 class="title-l">Sowing guide</h2>
+      <table id="sowing">
+        <caption>
+          Sowing guide
+        </caption>
+        <thead class="sowing-grid">
+          <tr>
+            <th class="cell-head"></th>
+            <th class="cell-head span-2" colspan="2">Indoors</th>
+            <th class="cell-head span-2" colspan="2">Outdoors</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th class="cell-head">Seed</th>
+            <th class="cell-head">Start</th>
+            <th class="cell-head">Depth</th>
+            <th class="cell-head">Plant out</th>
+            <th class="cell-head">Spacing</th>
+          </tr>
 
-          <div class="cell-head">Seed</div>
-          <div class="cell-head">Start</div>
-          <div class="cell-head">Depth</div>
-          <div class="cell-head">Plant out</div>
-          <div class="cell-head">Spacing</div>
+          <tr>
+            <th class="cell-head">Balcony tomato</th>
+            <td>March</td>
+            <td>1 cm</td>
+            <td>May</td>
+            <td>45 cm</td>
+          </tr>
 
-          <div class="cell-head">Balcony tomato</div>
-          <div>March</div>
-          <div>1 cm</div>
-          <div>May</div>
-          <div>45 cm</div>
+          <tr>
+            <th class="cell-head">Climbing bean</th>
+            <td>April</td>
+            <td>4 cm</td>
+            <td>June</td>
+            <td>20 cm</td>
+          </tr>
 
-          <div class="cell-head">Climbing bean</div>
-          <div>April</div>
-          <div>4 cm</div>
-          <div>June</div>
-          <div>20 cm</div>
+          <tr>
+            <th class="cell-head">Giant sunflower</th>
+            <td>April</td>
+            <td>2 cm</td>
+            <td>May</td>
+            <td>50 cm</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
 
-          <div class="cell-head">Giant sunflower</div>
-          <div>April</div>
-          <div>2 cm</div>
-          <div>May</div>
-          <div>50 cm</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="site-footer" id="donate">
+    <footer class="site-footer" id="donate">
       <p>Drop off spare seeds at 12 Fern Street, Tuesday to Saturday.</p>
       <div class="nav">
         <a href="https://www.rhs.org.uk/">Growing advice</a>
         <a href="https://www.seedsavers.org/">Seed saving</a>
       </div>
-    </div>
+    </footer>
   </body>
 </html>

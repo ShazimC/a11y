@@ -18,5 +18,6 @@ document.querySelector('#clear').addEventListener('click', () => {
 document.querySelectorAll('.reserve').forEach((control) => {
   control.addEventListener('click', () => {
     control.classList.toggle('is-reserved');
+    control.setAttribute('aria-pressed', control.classList.contains('is-reserved'));
   });
 });

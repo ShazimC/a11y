@@ -18,20 +18,20 @@ These came from visitors. Each describes a symptom, and some have more than one 
 6. **Screen reader user:** "The borrowing instructions read as one long run of paragraphs. One of the two questions below them doesn't sound like the other."
 7. **Screen reader user:** "Featured seeds is announced as a table, but it isn't data. The catalogue is data, but I only hear loose values."
 
-- [ ] Let users jump to the main content.
-- [ ] Let users jump to the menu.
+- [x] Let users jump to the main content.
+- [x] Let users jump to the menu.
 - [x] Fix the page's heading list.
 - [x] Fix the Tab order of the Reserve buttons.
 - [x] Make the Reserve buttons work with the keyboard.
 - [x] Make each Reserve button say which seed it's for.
-- [ ] Announce whether a reservation worked.
+- [x] Announce whether a reservation worked.
 - [ ] Make the reservation limit known to screen reader users.
 - [ ] Give the unhelpful link a useful name.
-- [ ] Make the notice findable by screen reader users.
+- [x] Make the notice findable by screen reader users.
 - [ ] Give every link and control a name that voice users can see and say.
-- [ ] Structure the borrowing instructions so they aren't one run of paragraphs.
+- [x] Structure the borrowing instructions so they aren't one run of paragraphs.
 - [ ] Make the two questions below the instructions announce the same way.
-- [ ] Stop the featured seeds being announced as a table.
+- [x] Stop the featured seeds being announced as a table.
 - [ ] Make the catalogue announce as a data table.
 
 ## Part 2: Rebuild the sowing guide
