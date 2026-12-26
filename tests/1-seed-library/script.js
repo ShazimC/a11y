@@ -1,22 +1,22 @@
-const filter = document.querySelector("#filter");
+const filter = document.querySelector('#filter');
 
 function applyFilter() {
   const query = filter.value.trim().toLowerCase();
-  document.querySelectorAll("[data-seed]").forEach((row) => {
+  document.querySelectorAll('[data-seed]').forEach((row) => {
     row.hidden = !row.dataset.seed.toLowerCase().includes(query);
   });
 }
 
-filter.addEventListener("input", applyFilter);
+filter.addEventListener('input', applyFilter);
 
-document.querySelector("#clear").addEventListener("click", () => {
-  filter.value = "";
+document.querySelector('#clear').addEventListener('click', () => {
+  filter.value = '';
   applyFilter();
   filter.focus();
 });
 
-document.querySelectorAll(".reserve").forEach((control) => {
-  control.addEventListener("click", () => {
-    control.classList.toggle("is-reserved");
+document.querySelectorAll('.reserve').forEach((control) => {
+  control.addEventListener('click', () => {
+    control.classList.toggle('is-reserved');
   });
 });
