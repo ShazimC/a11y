@@ -134,16 +134,3 @@ details {
   color: #fff;
   background: #1c5c33;
 }
-
-.sowing-grid {
-  display: grid;
-  grid-template-columns: 2fr repeat(4, 1fr);
-  border: 1px solid #6b7d6e;
-}
-.sowing-grid > div {
-  padding: 0.5rem;
-  border: 1px solid #6b7d6e;
-}
-.span-2 {
-  grid-column: span 2;
-}

@@ -30,19 +30,19 @@ These came from visitors. Each describes a symptom, and some have more than one 
 - [x] Make the notice findable by screen reader users.
 - [ ] Give every link and control a name that voice users can see and say.
 - [x] Structure the borrowing instructions so they aren't one run of paragraphs.
-- [ ] Make the two questions below the instructions announce the same way.
+- [x] Make the two questions below the instructions announce the same way.
 - [x] Stop the featured seeds being announced as a table.
-- [ ] Make the catalogue announce as a data table.
+- [x] Make the catalogue announce as a data table.
 
 ## Part 2: Rebuild the sowing guide
 
 The sowing guide is a grid of `div`s.
 
-- [ ] Rebuild it in semantic HTML, without ARIA.
-- [ ] Keep both header rows.
-- [ ] Make sure someone who lands on "4 cm" can tell it's the **indoor** **depth** for a **climbing bean**.
-- [ ] Style it however you like. The `data-table` class is there to reuse.
-- [ ] Check the page still looks roughly the same.
+- [x] Rebuild it in semantic HTML, without ARIA.
+- [x] Keep both header rows.
+- [x] Make sure someone who lands on "4 cm" can tell it's the **indoor** **depth** for a **climbing bean**.
+- [x] Style it however you like. The `data-table` class is there to reuse.
+- [x] Check the page still looks roughly the same.
 
 ## Part 3: Questions
 
@@ -80,8 +80,8 @@ Answer in your own words under each one.
 - [ ] Unplug your mouse and reserve a sunflower.
 - [ ] Undo the reservation, still without the mouse.
 - [ ] In your browser's dev tools, check the name, role and state of each control in the accessibility tree.
-- [ ] Turn on VoiceOver with Cmd+F5.
-- [ ] In the rotor (Ctrl+Option+U), browse by headings.
-- [ ] In the rotor, browse by landmarks.
-- [ ] In the rotor, browse by links.
+- [ ] Turn on a screen reader: VoiceOver with Cmd+F5 (Mac) or Narrator with Win+Ctrl+Enter (Windows).
+- [ ] Browse by headings: VoiceOver rotor (Ctrl+Option+U) or Narrator+F6.
+- [ ] Browse by landmarks: VoiceOver rotor or Narrator+F5.
+- [ ] Browse by links: VoiceOver rotor or Narrator+F7.
 - [ ] Ask Copilot to review your changes and answers.
