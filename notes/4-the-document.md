@@ -91,7 +91,7 @@ Commonly used for:
 ### Making iFrames accessible
 There are a couple different aspects to consider:
 
-1. Each iframe with distinct content should include a title element inside the parent tag.
+1. Each iframe with distinct content should include a title attribute for the parent element.
    - This title supplies AT users with more information about the content.
 2. It's good to set scrolling to "auto" or "yes" in the iframe settings.
    - This allows users with low vision to be able to scroll into content in the iframe that they may not have otherwise been able to detect.
