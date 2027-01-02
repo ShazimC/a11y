@@ -49,7 +49,7 @@ Good:
 Why? - lang attribute supports setting only one primary language.
 
 ### Section language
-You can specify the lang attribute for html elements as well. This is useful for langauge switched content.
+You can specify the lang attribute for html elements as well. This is useful for language switched content.
 
 Bad:
 ```html
